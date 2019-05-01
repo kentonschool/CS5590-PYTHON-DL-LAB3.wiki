@@ -10,9 +10,12 @@ As well as the natural_images dataset at https://www.kaggle.com/prasunroy/natura
 Perform linear regression using a neural network on any dataset.  
 _(Used the famous Boston Houses dataset)_ 
 ## Code:
-https://i.ibb.co/23qf3L4/LoadData.jpg
-https://i.ibb.co/N2mN03T/Load-Or-Create-NN.jpg
-https://i.ibb.co/Qdj7pDM/Random-Pred.jpg
+### Load in data
+![](https://i.ibb.co/23qf3L4/LoadData.jpg)
+### Load or create the model
+![](https://i.ibb.co/N2mN03T/Load-Or-Create-NN.jpg)
+### Do some random predictions to human-verify the model learned something
+![](https://i.ibb.co/Qdj7pDM/Random-Pred.jpg)
 ### Meta-parameters on first run vs 2nd run:
 ![](https://i.ibb.co/wW3DYmw/Metaparameters1.jpg)
 ![](https://i.ibb.co/X5fwzXv/Metaparameters2.jpg)
@@ -25,6 +28,8 @@ https://i.ibb.co/Qdj7pDM/Random-Pred.jpg
 ## Description:
 Perform linear regression on the heart disease dataset using a neural network
 ## Code:  
+### All code besides imports:
+![](https://i.ibb.co/p0Y4yZY/Part2.jpg)
 ### Meta-parameters on first run vs 2nd run:**  
 ![](https://i.ibb.co/bghVXw3/meta1.jpg)
 ![](https://i.ibb.co/94JJ31v/meta2.jpg)
@@ -39,6 +44,13 @@ Perform linear regression on the heart disease dataset using a neural network
 ![](https://i.ibb.co/wNVypnN/Loss2.jpg)
 # Part 3:
 ## Code:
-
+### Load dataset
+![](https://i.ibb.co/QMhKRJR/LoadData.jpg)
+### Split into train and test sets then normalize
+![](https://i.ibb.co/wdQhPdQ/Train-Test-Split-Normalize.jpg)
+### Load or create the model
+![](https://i.ibb.co/hBHfKpp/Load-Or-Make-Model.jpg)
+### If created and trained, save the model
+![](https://i.ibb.co/GpBkVbb/SaveEval.jpg)
 ## Output:
 ![](https://i.ibb.co/F4SfVYn/Part3-Results.jpg)
