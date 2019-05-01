@@ -64,18 +64,20 @@ Train a CNN to do image classification / recognition on the natural_images datas
 Do text classification with a CNN on the movie reviews dataset  
 !(https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data)
 ## Code:
+![lstm code](https://github.com/kentonschool/CS5590-PYTHON-DL-LAB3/blob/master/Part4_5_6/lstm_model.png)
 
 ## Output:
+![lstm output](https://github.com/kentonschool/CS5590-PYTHON-DL-LAB3/blob/master/Part4_5_6/lstm_output.png)
 
-  
 # Part 5:
 ## Description:
 Do text classification with an LSTM on the movie reviews dataset  
 !(https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data)
 ## Code:
+![cnn code](https://github.com/kentonschool/CS5590-PYTHON-DL-LAB3/blob/master/Part4_5_6/cnn_model.png)
 
 ## Output:
-
+![cnn output](https://github.com/kentonschool/CS5590-PYTHON-DL-LAB3/blob/master/Part4_5_6/cnn_output.png)
   
 # Part 6:
 ## Description:
@@ -83,7 +85,8 @@ Do text classification with an LSTM on the movie reviews dataset
 * Decide which model is better  
 * Tune the hyperparameters to get a good accuracy
 ## Code:
+![lstm tuned](https://github.com/kentonschool/CS5590-PYTHON-DL-LAB3/blob/master/Part4_5_6/lstm_tuned.png)
 
 ## Output:
-
+![tuned output](https://github.com/kentonschool/CS5590-PYTHON-DL-LAB3/blob/master/Part4_5_6/lstm_output_ttuned.png)
   
