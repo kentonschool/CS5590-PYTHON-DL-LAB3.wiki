@@ -41,8 +41,11 @@ Perform linear regression on the heart disease dataset using a neural network
 ### Loss on first run vs 2nd run:
 
 ![](https://i.ibb.co/ZfFkQLf/Loss1.jpg)
-![](https://i.ibb.co/wNVypnN/Loss2.jpg)
+![](https://i.ibb.co/wNVypnN/Loss2.jpg)  
+  
 # Part 3:
+## Description:
+Train a CNN to do image classification / recognition on the natural_images dataset
 ## Code:
 ### Load dataset
 ![](https://i.ibb.co/QMhKRJR/LoadData.jpg)
@@ -53,4 +56,33 @@ Perform linear regression on the heart disease dataset using a neural network
 ### If created and trained, save the model
 ![](https://i.ibb.co/GpBkVbb/SaveEval.jpg)
 ## Output:
-![](https://i.ibb.co/F4SfVYn/Part3-Results.jpg)
+![](https://i.ibb.co/F4SfVYn/Part3-Results.jpg)  
+  
+# Part 4:
+## Description:
+Do text classification with a CNN on the movie reviews dataset  
+!(https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data)
+## Code:
+
+## Output:
+
+  
+# Part 5:
+## Description:
+Do text classification with an LSTM on the movie reviews dataset  
+!(https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data)
+## Code:
+
+## Output:
+
+  
+# Part 6:
+## Description:
+* Compare the results of Part 4 and Part 5
+* Decide which model is better  
+* Tune the hyperparameters to get a good accuracy
+## Code:
+
+## Output:
+
+  
