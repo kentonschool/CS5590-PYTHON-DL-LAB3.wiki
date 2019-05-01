@@ -84,6 +84,8 @@ Do text classification with an LSTM on the movie reviews dataset
 * Compare the results of Part 4 and Part 5
 * Decide which model is better  
 * Tune the hyperparameters to get a good accuracy
+
+The cnn model vs the lstm model had surprisingly similar accuracies give or take a percent or two. The lstm model consistently was more accurate. Unfortunately, when tuning the hyper parameters the accuracy was decreasing no matter the layers. Sometimes less is more.
 ## Code:
 ![lstm tuned](https://github.com/kentonschool/CS5590-PYTHON-DL-LAB3/blob/master/Part4_5_6/lstm_tuned.png)
 
