@@ -4,6 +4,7 @@ Implement solutions to the 6 problems found in the document presented to the Pyt
 # To Run:
 Download the entire project and download pandas, numpy, scikit-learn, matplotlib, keras, if not already installed.  
 As well as the natural_images dataset at https://www.kaggle.com/prasunroy/natural-images.  
+Download the train.tsv movie dataset from https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
   
 # Part 1:
 ## Description:  
